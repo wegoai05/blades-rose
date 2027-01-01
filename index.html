@@ -4,7 +4,7 @@
 <meta name="claude:search" content="桌遊《血與刃的白薔薇》（Blades &amp; Rose）的非官方手機輔助桌。5 到 10 人輪流蓋牌、翻水晶、推理陣營，可用電腦玩家練習；設定 Firebase 後可多支手機同房連線。血紅、骨白與黑的黑暗奇幻風格。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@900&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#140a0d;--up:#231218;--line:#4a2a33;--ink:#f4ede6;--dim:#c3aeaa;--bone:#efe6dc;--red:#b5142c;--deep:#6d0a1c;--dk:#23090f;--serif:"Noto Serif TC","Songti TC",serif}
+:root{color-scheme:dark;--bg:#140a0d;--up:#231218;--line:#4a2a33;--ink:#f4ede6;--dim:#c3aeaa;--bone:#efe6dc;--red:#b5142c;--deep:#6d0a1c;--dk:#23090f;--cy:#3fd3df;--cd:#04262b;--serif:"Noto Serif TC","Songti TC",serif}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.25;margin:0}h2{font-size:23px}h3{font-size:19px}p,ol{margin:0}small{font-size:13px}
@@ -14,7 +14,7 @@ svg.i{width:26px;height:26px;fill:currentColor;display:block;flex:none}.dim{colo
 .main{background:var(--red);border-color:var(--red);color:#fff;font-weight:700;min-height:54px;font-size:18px}.link{background:none;border:0;text-decoration:underline;color:var(--dim)}.quiet{background:none;color:var(--dim)}
 .wrap{max-width:1040px;margin:auto;padding:0 max(16px,3vw)}
 header{background:var(--red);position:relative;overflow:hidden}header .wrap{min-height:clamp(210px,34vw,320px);display:grid;align-content:center;position:relative}header h1{font-size:clamp(36px,8vw,64px);line-height:1.05;color:#fff}header .en{font:600 clamp(20px,3.200vw,30px)/1.1 "Grenze Gotisch",serif;color:#ffd9d6;margin-bottom:8px}#art{position:absolute;right:0;top:0;height:100%;width:60%;overflow:visible}
-.ing header{display:none}#bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:8px;min-height:62px}#top{font-weight:700}
+.ing header{display:none}#bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:8px;min-height:62px}#top{font-weight:700;line-height:1.35}.btns{display:flex;gap:8px;flex:none}.btns button{padding:8px 11px;font-size:15px}
 main{padding-bottom:40px}main section{display:grid;gap:14px;padding:20px 0}
 .or{text-align:center;color:var(--dim)}#joinf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}#code{text-transform:uppercase;font:900 22px var(--serif);letter-spacing:.15em}#code::placeholder{font:16px "Noto Sans TC",sans-serif;letter-spacing:0;text-transform:none}
 .n{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.n button{font:900 22px var(--serif);padding:6px 0}.n small{font:13px "Noto Sans TC",sans-serif}
@@ -29,6 +29,8 @@ main .actn{background:var(--up);border-radius:8px;padding:16px;margin-top:14px}.
 .hand{display:flex;flex-wrap:wrap;gap:10px}.card{width:86px;aspect-ratio:5/7;border-radius:7px;display:grid;place-content:center;justify-items:center;gap:8px;padding:6px;border:1px solid #0006;box-shadow:inset 0 0 0 4px #0000,inset 0 0 0 5px #0003}.card .i{width:38px;height:38px}.card b{font-family:var(--serif);font-weight:900}.card small{font-size:13px;line-height:1.2;text-align:center}.card.big{width:112px}.card.big .i{width:56px;height:56px}
 .pickc .card{min-height:0;transition:transform .15s}.pickc .sel{transform:translateY(-8px);outline:4px solid #ff8c9b}.flip{animation:fl .45s both}@keyframes fl{from{transform:rotateY(90deg)}}
 .cols .tip{margin-top:14px}
+.inv{text-align:center;justify-items:center}.inv .code{font-size:clamp(56px,20vw,92px)}#joinf.solo1{grid-template-columns:1fr;width:100%;max-width:420px;text-align:left;gap:10px}.go{min-height:64px;font-size:22px;margin-top:6px}main .alt{justify-items:center;gap:0;padding-top:0}.or{border-top:1px solid var(--line);padding-top:18px;margin-top:4px}
+.fx,.cry{background:var(--cy)!important;color:var(--cd)!important}.fx small,.cry small{display:block;line-height:1.45}.ft{font:900 20px/1.3 var(--serif)}.cn{background:var(--cd)!important;color:var(--cy)!important}.cry{display:flex;gap:12px;align-items:center;text-align:left;border:0;padding:12px 14px}.cry .i{width:38px;height:38px}.cry.used{background:#21444a!important;color:#b9dde0!important}.cs{display:flex;align-items:center;gap:3px;font-size:13px;font-weight:700;color:var(--cy)}.cs .i{width:20px;height:20px}.cs.used{color:#8a7a7c;font-weight:400}.lc{color:var(--cy);font-weight:700}#fxl li::marker{color:var(--cy);font-weight:700}
 main .me{padding:14px 0}.me>button.on{background:var(--bone);color:var(--dk)}.secret{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px}.secret>div:last-child{display:grid;gap:8px;align-content:start;font-size:15px}
 .log{display:grid;gap:12px}.log>div{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}.log>div>b{font:900 20px var(--serif)}.mini{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.mini span{border-radius:4px;padding:1px 8px;font-size:14px}
 main .end{padding:28px 20px;border-radius:8px;gap:6px}.end h2{font-size:38px}.ri{width:42px;height:42px;border-radius:6px;display:grid;place-items:center}.pt{flex:none!important;font:900 24px var(--serif)}
@@ -45,7 +47,7 @@ dialog{background:var(--up);color:var(--ink);border:1px solid var(--line);border
 <symbol id="i-twin" viewBox="0 0 24 24"><path d="M2 2l4 1 9.500 11.500-2 2L3 6ZM22 2l-4 1-4.700 5.700 2.300 2.800L21 6ZM8.200 14.300l2.200 2.700-2.300 2.300 1 1-1.500 1.500-1.800-1.800L3.500 22 2 20.500 4.200 18 2.500 16.300 4 14.800l1.200 1ZM15.800 17l1.900-2.100 1 .9 1.300-1 1.500 1.500-1.700 1.700L22 20.500 20.500 22l-2.300-2-1.800 1.800-1.500-1.500 1-1-1.200-1.300Z"/></symbol>
 <symbol id="i-great" viewBox="0 0 24 24"><path d="M12 .8 15.500 4v11H20v2.600h-6.500V21h1V23h-5v-2h1v-3.400H4V15h4.500V4ZM11.300 5v10h1.400V5Z" fill-rule="evenodd"/></symbol>
 <symbol id="i-dark" viewBox="0 0 24 24"><path d="M9.500 2A10 10 0 1 0 22 14.500 8.500 8.500 0 0 1 9.500 2ZM21.500 2l-7 5.200-1-1-1.200 1.200 1.300 1.300-2.100 2.100 1.700 1.700 2.100-2.100 1.300 1.300 1.200-1.200-1-1Z"/></symbol>
-<symbol id="i-ghost" viewBox="0 0 24 24"><path d="M12 1.500c4.800 0 7.500 3.500 7.500 8.500v12l-2.800-2.200-2.300 2.700L12 20l-2.400 2.500-2.300-2.700L4.500 22V10c0-5 2.700-8.500 7.500-8.500ZM9 8.500c-1.100 0-1.700.9-1.700 2s.6 2 1.700 2 1.700-.9 1.700-2-.6-2-1.700-2Zm6 0c-1.100 0-1.700.9-1.700 2s.6 2 1.700 2 1.700-.9 1.700-2-.6-2-1.700-2Z" fill-rule="evenodd"/></symbol></defs></svg>
+<symbol id="i-crystal" viewBox="0 0 24 24"><path d="M12 1l7 6.500v9L12 23l-7-6.500v-9ZM7 9v6.600l4 3.700V11.500Zm10 0-4 2.500v7.800l4-3.700ZM12 3.700 8.300 7.200 12 9.600l3.700-2.400Z" fill-rule="evenodd"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24"><path d="M12 1.500c4.800 0 7.500 3.500 7.500 8.500v12l-2.800-2.200-2.300 2.700L12 20l-2.400 2.500-2.300-2.700L4.500 22V10c0-5 2.700-8.500 7.500-8.500ZM9 8.500c-1.100 0-1.700.9-1.700 2s.6 2 1.700 2 1.700-.9 1.700-2-.6-2-1.700-2Zm6 0c-1.100 0-1.700.9-1.700 2s.6 2 1.700 2 1.700-.9 1.700-2-.6-2-1.700-2Z" fill-rule="evenodd"/></symbol></defs></svg>
 <header><svg id="art" viewBox="0 0 560 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="一朵白薔薇被長劍貫穿">
 <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf4"/><stop offset="1" stop-color="#d9c3bd"/></linearGradient><linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9d6cf"/></linearGradient><linearGradient id="sw" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#5a4a50"/><stop offset=".5" stop-color="#3a2a30"/><stop offset=".5" stop-color="#150a0e"/></linearGradient>
 <path id="p1" d="M0 6C-62-10-86-84-42-128C-22-146 24-146 44-126C86-82 60-8 0 6Z"/><path id="lf" d="M0 0C30-46 96-60 150-30C112 12 48 30 0 0Z"/></defs>
@@ -56,7 +58,7 @@ dialog{background:var(--up);color:var(--ink);border:1px solid var(--line);border
 <g transform="translate(300 165) rotate(-38)"><path d="M-330 0L-300-13H-70L-84 0L-66 13H-300Z" fill="url(#sw)"/><path d="M-300-2H-80V1H-300Z" fill="#8d7b80"/></g>
 <g fill="#5b0716"><path d="M232 226c10 18 12 28 0 34-12-6-10-16 0-34ZM205 268c7 13 8 20 0 24-8-4-7-11 0-24Z"/></g>
 </svg><div class="wrap"><div class="en">Blades &amp; Rose</div><h1>血與刃<br>多人桌</h1></div></header>
-<div class="wrap" id="bar"><span id="top"></span><button id="rules">規則說明</button></div>
+<div class="wrap" id="bar"><span id="top"></span><span class="btns"><button id="snd" aria-pressed="true">音效：開</button><button id="rules">規則</button></span></div>
 <main class="wrap" id="app"></main><div id="toast" role="status" hidden></div>
 <dialog id="ask"><form method="dialog"><h3 id="askt"></h3><button class="main" id="asky" value="y"></button><button value="n">取消</button></form></dialog>
 <dialog id="help"><form method="dialog"><h2>怎麼玩</h2>
@@ -64,7 +66,7 @@ dialog{background:var(--up);color:var(--ink);border:1px solid var(--line);border
 <h3>每回合</h3><ol><li>拿金幣的人，把金幣交給還沒用過水晶的人。</li><li>他翻開自己的水晶，立刻發動。</li><li>從他開始順時針，每人決定蓋一張牌或不出。大家看得到誰有出牌，看不到出什麼。</li><li>洗混後一起翻開。只要有血刃，這回合的信者和司教全部死亡；沒有血刃就存活。白薔薇和血刃同時出現，壞人立刻獲勝。</li></ol>
 <p>幽魂只是煙霧彈，沒有效果。每個人的水晶都用過後遊戲結束：好人手上還有信者、司教或白薔薇就算壞人贏，都出完就算好人贏。</p>
 <h3>手牌</h3><p>每人有身分牌、信者、幽魂各一張。雙刃是兩張雙刃加一張信者。壞人也有信者牌，打出去可以騙取信任，但會幫到好人。</p>
-<h3>12 種水晶</h3><ol id="fxl"></ol><h3>各人數的角色</h3><table id="conf"></table><p class="dim">玩家自製的非官方輔助工具，效果文字為重新撰寫，請以實體規則書為準。</p><button class="main">關閉</button></form></dialog>
+<h3 class="lc">12 種水晶</h3><p>遊戲中青藍色的都是水晶。拿到金幣的人會自動發動自己的水晶，每人一局只用一次。</p><ol id="fxl"></ol><h3>各人數的角色</h3><table id="conf"></table><p class="dim">玩家自製的非官方輔助工具，效果文字為重新撰寫，請以實體規則書為準。</p><button class="main">關閉</button></form></dialog>
 <!-- Firebase 設定放在 firebase-config.js -->
 <script src="firebase-config.js"></script>
 <script>/* QR Code 產生器：qrcode-generator 1.4.4，Copyright (c) 2009 Kazuhiko Arase，MIT License */
@@ -2465,12 +2467,45 @@ function pubOf(G,on={}){const l=G.phase==='lobby',o=G.phase==='over';const p={ph
 function secOf(G,u){if(!G.role?.[u]||G.phase==='lobby')return null;const r=G.role[u],eye=['rose','bishop','twin','great'],us=G.players.map(p=>p.u);
  return{no:G.no,role:r,hand:G.hand[u],crystal:G.crystal[u],used:G.used.includes(u),sees:eye.includes(r)?us.filter(x=>x!==u&&eye.includes(G.role[x])):null,dark:r==='dark'&&G.darkSees?us.filter(x=>['rose','bishop'].includes(G.role[x])).map(x=>[x,G.role[x]]):null,peek:G.peek[u]||[],legal:G.phase==='play'&&G.order[G.turn]===u?legal(G,u):null,mine:G.table.find(x=>x.u===u)?.c||null}}
 
+/* ===== 音效：全部即時合成，不需要音檔 ===== */
+const SND=(()=>{let ctx=null,out=null;
+ const master=c=>{const g=c.createGain(),k=c.createDynamicsCompressor();g.gain.value=.55;g.connect(k);k.connect(c.destination);return g};
+ const tone=(c,o,t,f,d,v,type='sine',f2)=>{const s=c.createOscillator(),g=c.createGain();s.type=type;s.frequency.setValueAtTime(f,t);if(f2)s.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+Math.min(.015,d/4));g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(g);g.connect(o);s.start(t);s.stop(t+d+.02)};
+ const pad=(c,o,t,f,d,v)=>{for(const k of[1,1.004]){const s=c.createOscillator(),g=c.createGain(),l=c.createBiquadFilter();s.type='triangle';s.frequency.value=f*k;l.type='lowpass';l.frequency.value=1400;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+d*.3);g.gain.linearRampToValueAtTime(.0001,t+d);s.connect(l);l.connect(g);g.connect(o);s.start(t);s.stop(t+d+.02)}};
+ const noise=(c,o,t,d,v,f1,f2,q=1)=>{const n=Math.ceil(c.sampleRate*d),b=c.createBuffer(1,n,c.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=c.createBufferSource(),l=c.createBiquadFilter(),g=c.createGain();s.buffer=b;l.type='bandpass';l.Q.value=q;l.frequency.setValueAtTime(f1,t);l.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+d*.25);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(l);l.connect(g);g.connect(o);s.start(t)};
+ const toll=(c,o,t,f,v)=>[[1,1],[2,.5],[2.400,.35],[3,.2],[4.500,.12]].forEach(([k,a])=>tone(c,o,t,f*k,2.600/Math.sqrt(k),v*a));
+ const slash=(c,o,t)=>{noise(c,o,t,.28,.9,1200,7500,1.2);[2100,2930,3870,5210].forEach((f,i)=>tone(c,o,t+.1,f,.9-i*.12,.1))};
+ const P={
+  night:(c,o,t)=>{toll(c,o,t,110,.5);toll(c,o,t+1.1,110,.35)},
+  turn:(c,o,t)=>{tone(c,o,t,659,.7,.3);tone(c,o,t+.14,988,1,.28);tone(c,o,t+.14,1976,.5,.06)},
+  card:(c,o,t)=>{noise(c,o,t,.16,.7,900,3800,.8);tone(c,o,t+.11,150,.16,.6,'sine',60)},
+  pass:(c,o,t)=>tone(c,o,t,200,.14,.25,'sine',120),
+  crystal:(c,o,t)=>[1047,1319,1568,2093,2637].forEach((f,i)=>{tone(c,o,t+i*.075,f,1.1,.16);tone(c,o,t+i*.075,f*2.01,.5,.04)}),
+  safe:(c,o,t)=>[392,494,587,784].forEach((f,i)=>tone(c,o,t+i*.09,f,1.2,.2,'triangle')),
+  calm:(c,o,t)=>noise(c,o,t,.9,.5,300,900,2),
+  blade:(c,o,t)=>{slash(c,o,t);tone(c,o,t+.12,95,.7,.6,'sine',45)},
+  rose:(c,o,t)=>{slash(c,o,t);slash(c,o,t+.24);toll(c,o,t+.55,73,.6)},
+  good:(c,o,t)=>{[262,330,392,523].forEach(f=>pad(c,o,t,f,2.800,.13));[523,659,784,1047].forEach((f,i)=>tone(c,o,t+.2+i*.16,f,1.5,.18))},
+  evil:(c,o,t)=>{[110,131,165,220].forEach(f=>pad(c,o,t,f,3,.18));toll(c,o,t,65,.55);toll(c,o,t+1.2,65,.4)}};
+ const unlock=()=>{try{if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ctx=new A();out=master(ctx)}if(ctx.state!=='running')ctx.resume().catch(()=>{})}catch{}};
+ return{P,master,unlock,on:true,play(n,d=0){if(this.on&&ctx?.state==='running')try{P[n](ctx,out,ctx.currentTime+.02+d)}catch{}}}})();
+/* 依照畫面變化決定要播什麼。me：自己的提示；all：大家共同的聲音，只由房主和中央圖板播放，避免每支手機同時響 */
+function cues(a,b,me,all){const q=[];if(b.phase==='lobby')return q;
+ if(b.phase==='night'){if(a?.no!==b.no||a.phase!=='night')if(all)q.push(['night',0]);return q}
+ if(b.phase==='over'){if(a&&a.phase!=='over'&&all)q.push([WIN[b.win][0]==='w'?'good':'evil',0]);return q}
+ if(!a)return q;let d=0;
+ if(a.round!==b.round){if(all)q.push(['crystal',0]);d=.75}
+ else{const old=Object.fromEntries(a.players.map(p=>[p.u,p.act]));for(const p of b.players)if(p.act&&p.act!=='none'&&p.act!==old[p.u]&&(all||p.u===me)){q.push([p.act==='play'?'card':'pass',0]);d=.3;break}}
+ if(b.phase==='reveal'&&a.phase!=='reveal'){if(all){const c=b.last.cards.map(x=>x.c);q.push([b.win==='killrose'?'rose':c.some(isBlade)?'blade':c.includes('rose')||c.some(isBud)?'safe':'calm',d+.15])}}
+ else if(b.phase!=='reveal'&&b.wait.includes(me))q.push(['turn',d]);
+ return q}
+
 /* ===== 畫面與連線 ===== */
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem('br2-'+k);v===null?localStorage.removeItem('br2-'+k):localStorage.setItem('br2-'+k,v)}catch{return null}};
 const ic=r=>`<svg class="i" aria-hidden="true"><use href="#i-${r}"/></svg>`;
 const cfg=typeof firebaseConfig==='object'&&firebaseConfig&&firebaseConfig.apiKey&&!/貼上|YOUR/.test(firebaseConfig.apiKey)?firebaseConfig:null;
-const S={mode:null,code:null,me:null,host:null,pub:null,sec:null,watch:false,show:false,sel:null,busy:false,net:true,gone:false};
+const S={mode:null,code:null,me:null,host:null,pub:null,sec:null,watch:false,show:false,cry:false,sel:null,busy:false,net:true,gone:false};
 let G=null,joins={},db=null,offs=[],botT=null,lastStep=null;
 
 /* --- 房主：套用動作並寫回 --- */
@@ -2517,11 +2552,11 @@ async function enter(code,watch){code=code.toUpperCase().replace(/[^A-Z0-9]/g,''
  on(room().child('sec/'+S.me+'/s'),s=>{S.sec=s.val()?JSON.parse(s.val()):null;render()});
  on(room().child('pub/p'),s=>{if(!s.exists()){quit();toast('房主已關閉房間');return}const p=JSON.parse(s.val());if(p.step!==S.pub?.step||G)S.busy=false;S.pub=p;render()});
  awake();render()}
-function quit(soft){offs.forEach(f=>f());offs=[];clearTimeout(botT);G=null;joins={};Object.assign(S,{mode:null,code:null,host:null,pub:null,sec:null,sel:null,show:false,busy:false});lastStep=null;if(!soft){ls('room',null);if(new URLSearchParams(location.search).has('room'))try{history.replaceState(null,'',location.pathname)}catch{}render()}}
+function quit(soft){offs.forEach(f=>f());offs=[];clearTimeout(botT);G=null;joins={};Object.assign(S,{mode:null,code:null,host:null,pub:null,sec:null,sel:null,show:false,cry:false,busy:false});lastStep=null;if(!soft){ls('room',null);if(new URLSearchParams(location.search).has('room'))try{history.replaceState(null,'',location.pathname)}catch{}render()}}
 async function leave(){const c=S.code,h=S.host===S.me;try{if(S.mode==='net'){offs.forEach(f=>f());offs=[];await commitQ;const r=room(c);if(h){await r.update({joins:null,act:null,sec:null,hid:null});await r.child('pub').remove()}else{r.child('joins/'+S.me+'/on').onDisconnect().cancel().catch(()=>{});await r.child('joins/'+S.me).remove()}}}catch(e){console.error(e)}quit()}
 function solo(n){quit(true);S.mode='solo';S.me=S.host='me';G=newG();G.players=[{u:'me',name:clean(ls('name')||'我')},...['小安','阿凱','佳佳','柏宇','小魚','阿哲','怡君','大熊','Mia'].slice(0,n-1).map((name,i)=>({u:'b'+i,name,bot:true}))];deal(G);commit()}
 let lock;const awake=async()=>{try{lock=await navigator.wakeLock?.request('screen')}catch{}};
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&S.mode)awake();else if(S.show){S.show=false;render()}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&S.mode)awake();else if(S.show||S.cry){S.show=S.cry=false;render()}});
 
 /* --- 畫面 --- */
 let tt;function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,6000)}
@@ -2532,10 +2567,12 @@ const goal=n=>`<div class="goal"><div class="w">好人：信者存活<b>${n-3} �
 const inviteUrl=()=>location.origin+location.pathname+'?room='+S.code;
 function qr(){const q=qrcode(0,'M');q.addData(inviteUrl());q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x} ${y}h1v1h-1z`;return`<svg class="qr" viewBox="-3 -3 ${n+6} ${n+6}" role="img" aria-label="加入房間的 QR Code"><path fill="#fff" d="M-3-3h${n+6}v${n+6}H-3z"/><path fill="#140a0d" d="${d}"/></svg>`}
 
-function vHome(){const c=ls('room');return`<section><h2>大家一起玩</h2>
- <label for="name">你的名字</label><input id="name" maxlength="10" autocomplete="off" value="${esc(ls('name')||'')}" placeholder="例如：小明">
- ${cfg?`<button class="main" id="create">開新房間</button><div class="or">或加入朋友的房間</div>
- <form id="joinf"><input id="code" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="4 碼房號" aria-label="房號" value="${esc(new URLSearchParams(location.search).get('room')||c||'')}"><button>加入</button></form><button class="link" id="watch">只當中央圖板（放桌上給大家看，不佔座位）</button>`
+const urlRoom=()=>(new URLSearchParams(location.search).get('room')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
+function vHome(){const c=ls('room'),q=cfg&&urlRoom(),name=`<label for="name">你的名字</label><input id="name" maxlength="10" autocomplete="off" value="${esc(ls('name')||'')}" placeholder="例如：小明">`;
+ if(q)return`<section class="inv"><p>朋友邀請你加入</p><div class="code">${esc(q)}</div><form id="joinf" class="solo1">${name}<input type="hidden" id="code" value="${esc(q)}"><button class="main go">加入房間</button></form></section>
+ <section class="alt"><button class="link" id="watch">這支裝置只當中央圖板，不參加遊戲</button><button class="link" id="home">不是這個房間？回首頁</button></section>`;
+ return`<section><h2>大家一起玩</h2>${name}
+ ${cfg?`<form id="joinf"><input id="code" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="4 碼房號" aria-label="房號" value="${esc(c||'')}"><button class="main">加入房間</button></form><button class="link" id="watch">只當中央圖板（放桌上給大家看，不佔座位）</button><div class="or">還沒有房間嗎？由一個人開房，其他人掃碼加入</div><button id="create">我要當房主，開新房間</button>`
  :'<p class="tip">多人連線還沒開啟。完成 Firebase 設定後，這裡會出現「開新房間」和「加入房間」。</p>'}</section>
  <section><h2>自己先練習</h2><p class="dim">其他人由電腦代替，不需要網路。</p><div class="n">${[5,6,7,8,9,10].map(n=>`<button data-solo="${n}" aria-label="${n} 人局">${n}<small>人</small></button>`).join('')}</div></section>`}
 function vLobby(){const p=S.pub,n=p.players.length,h=S.host===S.me,ok=n>=5;const sc=Object.values(p.score).length;
@@ -2548,32 +2585,32 @@ const vScore=()=>{const a=Object.values(S.pub.score).sort((a,b)=>b.p-a.p);return
 function vBoard(){const p=S.pub,n=p.players.length,A=p.area,pip=(k,m)=>`<div class="pips">${Array.from({length:Math.max(m,k)},(_,i)=>`<i class="${i<k?'on':''}"></i>`).join('')}</div>`;
  return`<div class="board"><div class="w"><span>信者存活</span><b>${A.sac}<small>／${n-3}</small></b>${pip(A.sac,n-3)}</div><div class="mid ${A.rose?'safe':''}">${ic('rose')}<span>${p.win==='killrose'?'白薔薇遇刺':A.rose?'白薔薇平安':'白薔薇未現身'}</span></div><div class="b"><span>信者死亡</span><b>${A.dead}<small>／${n-2}</small></b>${pip(A.dead,n-2)}</div></div>`}
 function vMe(){const s=S.sec;if(!s)return'';const nm=a=>a.map(pn).join('、');
- return`<section class="me"><button id="peek" class="${S.show?'on':''}" aria-expanded="${S.show}">${S.show?'蓋起來':'看我的身分和手牌（別讓旁邊的人看到）'}</button>${S.show?`<div class="secret">${card(s.role,'big')}<div><h3>你是${R[s.role][0]}，${side(s.role)==='w'?'好人':'壞人'}</h3>
+ return`<section class="me"><button id="cry" class="cry ${s.used?'used':''}" aria-expanded="${S.cry}">${ic('crystal')}<span><b>${s.used?'你的水晶已經用過了':'你的水晶，還沒使用'}</b><small>${S.cry?`${s.crystal} 號，${FX[s.crystal][0]}。${FX[s.crystal][1]}`:'點一下看效果，別讓旁邊的人看到'}</small>${S.cry&&!s.used?'<small>拿到金幣時會自動發動，不用自己按。</small>':''}</span></button><button id="peek" class="${S.show?'on':''}" aria-expanded="${S.show}">${S.show?'蓋起來':'看我的身分和手牌（別讓旁邊的人看到）'}</button>${S.show?`<div class="secret">${card(s.role,'big')}<div><h3>你是${R[s.role][0]}，${side(s.role)==='w'?'好人':'壞人'}</h3>
  <p>${s.sees?`一起睜眼的人：<b>${nm(s.sees)}</b>。這裡面有好人也有壞人，系統不會告訴你誰是誰。`:s.role==='dark'?'你沒有睜眼，不知道隊友是誰，隊友也不知道你。':'你沒有睜眼，要靠推理找出隊友。'}</p>
  ${s.dark?`<p class="tip">${s.dark.map(([u,r])=>`${R[r][0]}是 <b>${pn(u)}</b>`).join('，')}</p>`:''}${s.peek.map(k=>`<p class="tip">第 ${k.r} 回合你偷看到 <b>${pn(k.u)}</b> 有一張「${R[k.c][0]}」</p>`).join('')}
- <p>你的水晶：<b>${s.crystal} 號，${FX[s.crystal][0]}</b>${s.used?'（已用過）':''}<br><span class="dim">${FX[s.crystal][1]}</span></p></div></div><div class="hand" ${S.pub.wait?.includes(S.me)&&['play','swap2'].includes(S.pub.phase)?'hidden':''}>${s.hand.map(c=>card(c)).join('')||'<p class="dim">手牌已經出完</p>'}</div>`:''}</section>`}
+</div></div><div class="hand" ${S.pub.wait?.includes(S.me)&&['play','swap2'].includes(S.pub.phase)?'hidden':''}>${s.hand.map(c=>card(c)).join('')||'<p class="dim">手牌已經出完</p>'}</div>`:''}</section>`}
 function vAct(){const p=S.pub,mine=p.wait.includes(S.me),h=S.host===S.me,w=p.wait[0],B=S.busy?'disabled':'';let t='',b='';const pk=us=>`<div class="pick">${us.map(u=>`<button data-v="${esc(u)}" ${B}>${you(u)==='你'?pn(u)+'（你）':pn(u)}</button>`).join('')}</div>`;
  const left=(d)=>{const i=p.players.findIndex(x=>x.u===p.coin),n=p.players.length;return p.players[(i+d+n)%n].u};
  if(p.phase==='night'){t=mine?'天黑了，先確認你的身分':`等 ${p.wait.length} 位玩家看完身分`;b=mine?`<p>${S.show?'記住了就按下面。':'先按「看我的身分和手牌」。'}</p><button class="main" id="ready" ${S.show&&!S.busy?'':'disabled'}>我記住了</button>`:`<p class="dim">${p.wait.map(pn).join('、')}</p>`}
- else if(p.phase==='coin'){t=mine?'你拿著金幣，要交給誰？':`${pn(p.coin)} 正在決定把金幣交給誰`;b=(mine?'<p>拿到金幣的人會翻開自己的水晶，並立刻發動。</p>'+pk(p.cands):'')}
+ else if(p.phase==='coin'){t=mine?'你拿著金幣，要交給誰？':`${pn(p.coin)} 正在決定把金幣交給誰`;b=(mine?'<p>拿到金幣的人會翻開自己的<span class="lc">水晶</span>，並立刻發動。</p>'+pk(p.cands):'')}
  else if(p.phase==='effect'){t=mine?(p.eff.n===5?(p.eff.t.length?`甲是 ${pn(p.eff.t[0])}，再選乙`:'先選甲'):'選一個人發動水晶'):`${pn(p.coin)} 正在選水晶的對象`;b=mine?pk(p.cands):''}
  else if(p.phase==='play'){t=mine?'輪到你了':`等 ${pn(w)} 決定`;if(mine&&S.sec?.legal){const L=S.sec.legal;b=`<p>${L.pass?'選一張蓋牌打出，或這回合不出牌。':L.cards.length===1&&S.sec.hand.length>1?'水晶指定你只能出這一張。':'水晶指定你這回合一定要出牌。'}</p>
   ${S.show?`<div class="hand pickc">${S.sec.hand.map((c,i)=>`<button data-c="${i}" class="card ${side(c)} ${S.sel===i?'sel':''}" ${L.cards.includes(i)?'':'disabled'} aria-pressed="${S.sel===i}">${ic(c)}<b>${R[c][0]}</b></button>`).join('')}</div><div class="two"><button id="pass" ${L.pass&&!S.busy?'':'disabled'}>不出牌</button><button class="main" id="play" ${S.sel===null||S.busy?'disabled':''}>蓋牌打出</button></div>`:'<button class="main" id="peek2">翻開我的手牌</button>'}`}}
  else if(p.phase==='swap'){t=mine?'要讓誰換一張牌？':`${pn(p.coin)} 正在決定要不要讓人換牌`;b=mine?pk(p.cands)+`<button id="noswap" ${B}>都不換</button>`:''}
  else if(p.phase==='swap2'){t=mine?'你被指定換牌':`${pn(w)} 正在換牌`;b=mine&&S.sec?(S.show?`<p>你原本出的是「${R[S.sec.mine]?.[0]||''}」，選一張手牌換上去。</p><div class="hand pickc">${S.sec.hand.map((c,i)=>`<button data-c="${i}" class="card ${side(c)} ${S.sel===i?'sel':''}" aria-pressed="${S.sel===i}">${ic(c)}<b>${R[c][0]}</b></button>`).join('')}</div><button class="main" id="play" ${S.sel===null||S.busy?'disabled':''}>換成這張</button>`:'<button class="main" id="peek2">翻開我的手牌</button>'):''}
  else if(p.phase==='reveal'){const x=p.last;t=x.txt;b=`<div class="hand open">${x.cards.map((c,i)=>card(c.c,'flip',c.u?`<small>${pn(c.u)}</small>`:'')).join('')}</div>${mine||h?`<button class="main" id="next" ${B}>${p.win?'看結果':'下一回合'}</button>`:`<p class="dim">等 ${pn(p.coin)} 或房主繼續</p>`}`}
- const E=p.eff&&['effect','play','swap','swap2','reveal'].includes(p.phase)?`<div class="fx"><span class="cn">${p.eff.n}</span><div><b>${FX[p.eff.n][0]}</b><br>${[3,4].includes(p.eff.n)?(p.eff.t.length?`指定 ${p.eff.t.map(pn)}，`:'對方沒有手牌，不發動。'):''}${FX[p.eff.n][1]}${p.eff.t.length&&![3,4].includes(p.eff.n)&&p.phase!=='effect'?`<br>對象：<b>${p.eff.t.map(pn).join(p.eff.n===5?' → ':'、')}</b>`:''}<div class="dim2">由 ${pn(p.coin)} 發動</div></div></div>`:'';
+ const E=p.eff&&['effect','play','swap','swap2','reveal'].includes(p.phase)?`<div class="fx"><span class="cn">${p.eff.n}</span><div><small>這回合的水晶，由 ${pn(p.coin)} 發動</small><b class="ft">${FX[p.eff.n][0]}</b><br>${[3,4].includes(p.eff.n)?(p.eff.t.length?`指定 ${p.eff.t.map(pn)}，`:'對方沒有手牌，不發動。'):''}${FX[p.eff.n][1]}${p.eff.t.length&&![3,4].includes(p.eff.n)&&p.phase!=='effect'?`<br>對象：<b>${p.eff.t.map(pn).join(p.eff.n===5?' → ':'、')}</b>`:''}</div></div>`:'';
  const stuck=h&&!mine&&S.mode==='net'&&!['reveal'].includes(p.phase)&&p.wait.some(u=>!p.players.find(x=>x.u===u)?.bot);
  return`<section class="actn ${mine?'mine':''}" aria-live="polite">${E}<h2>${t}</h2>${b}${stuck?'<button class="link" id="auto">有人斷線卡住了？替他隨機決定</button>':''}</section>`}
 function vSeats(){const p=S.pub;const st=x=>p.phase==='night'?(p.wait.includes(x.u)?'看身分中':'好了'):['play','swap','swap2','reveal'].includes(p.phase)?(x.act==='play'?'已出牌':x.act==='pass'?'不出':x.act==='none'?'沒手牌':p.wait.includes(x.u)?'思考中':'等待'):p.wait.includes(x.u)?'思考中':'';
- return`<section><h2>座位</h2><ol class="pls g">${p.players.map((x,i)=>`<li class="${p.wait.includes(x.u)&&p.phase!=='night'?'now':''}"><span class="no">${i+1}</span><div><b>${esc(x.name)}${x.u===S.me?'（你）':''}</b><small>${x.hc} 張手牌，水晶${x.used?'已用':'未用'}${x.off?'，離線':''}</small></div>${x.u===p.coin?'<span class="coin" title="金幣">金幣</span>':''}<span class="tag ${x.act==='play'?'p':''}">${st(x)}</span></li>`).join('')}</ol></section>`}
-const vLog=()=>S.pub.log.length?`<section><h2>前面幾回合</h2><div class="log">${[...S.pub.log].reverse().map(l=>`<div><b>${l.r}</b><div><p>${esc(l.txt)}</p><p class="dim">${l.n} 號水晶（${pn(l.coin)}）。出牌：${l.played.map(pn).join('、')||'沒有人'}</p><div class="mini">${l.cards.map(c=>`<span class="${side(c.c)}">${R[c.c][0]}${c.u?`（${pn(c.u)}）`:''}</span>`).join('')}</div></div></div>`).join('')}</div></section>`:'';
+ return`<section><h2>座位</h2><ol class="pls g">${p.players.map((x,i)=>`<li class="${p.wait.includes(x.u)&&p.phase!=='night'?'now':''}"><span class="no">${i+1}</span><div><b>${esc(x.name)}${x.u===S.me?'（你）':''}</b><small>${x.hc} 張手牌${x.off?'，離線':''}</small></div><span class="cs ${x.used?'used':''}">${ic('crystal')}${x.used?'已用':'水晶'}</span>${x.u===p.coin?'<span class="coin" title="金幣">金幣</span>':''}<span class="tag ${x.act==='play'?'p':''}">${st(x)}</span></li>`).join('')}</ol></section>`}
+const vLog=()=>S.pub.log.length?`<section><h2>前面幾回合</h2><div class="log">${[...S.pub.log].reverse().map(l=>`<div><b>${l.r}</b><div><p>${esc(l.txt)}</p><p class="dim"><span class="lc">${l.n} 號水晶</span>（${pn(l.coin)}）。出牌：${l.played.map(pn).join('、')||'沒有人'}</p><div class="mini">${l.cards.map(c=>`<span class="${side(c.c)}">${R[c.c][0]}${c.u?`（${pn(c.u)}）`:''}</span>`).join('')}</div></div></div>`).join('')}</div></section>`:'';
 function vOver(){const p=S.pub,[s,t]=WIN[p.win],me=p.players.find(x=>x.u===S.me),h=S.host===S.me;return`<section class="end ${s}"><h2>${s==='w'?'好人獲勝':'壞人獲勝'}</h2><p>${t}</p>${me?`<p><b>你是${R[me.role][0]}，${side(me.role)===s?`贏了，得 ${me.pts} 分`:'輸了，得 0 分'}</b></p>`:''}</section>
  <section><h2>大家的身分</h2><ol class="pls g">${[...p.players].sort((a,b)=>ROLES.indexOf(a.role)-ROLES.indexOf(b.role)).map(x=>`<li><span class="ri ${side(x.role)}">${ic(x.role)}</span><div><b>${esc(x.name)}</b><small>${R[x.role][0]}</small></div><b class="pt">${x.pts?'+'+x.pts:0}</b></li>`).join('')}</ol>
  ${h?'<button class="main" id="again">再玩一局</button>':'<p class="dim">等房主開下一局。</p>'}</section>${vScore()}${vBoardLog()}`}
 const vBoardLog=()=>vLog().replace('前面幾回合','這局的經過');
-function render(){const p=S.pub;document.body.classList.toggle('ing',!!S.mode);if(!S.mode){const v=$('name')?.value;if(!$('name')||S.homeCfg!==!!cfg)$('app').innerHTML=vHome();S.homeCfg=!!cfg;$('top').textContent='';return}
- if(p.step!==lastStep){const first=lastStep===null;if(!first){S.sel=null;if(!(p.phase==='night'))S.show=false}lastStep=p.step;if(!first&&p.wait?.includes(S.me)&&p.phase!=='reveal')try{navigator.vibrate?.(120)}catch{}}
+function render(){const p=S.pub;document.body.classList.toggle('ing',!!S.mode);if(!S.mode){const v=$('name')?.value;if(!$('name'))$('app').innerHTML=vHome();S.homeCfg=!!cfg;$('top').textContent='';return}
+ if(p.step!==lastStep){for(const[n,d]of cues(lastStep===null?(S.mode==='solo'?{}:null):S.prev,p,S.watch?null:S.me,S.mode==='solo'||S.host===S.me||S.watch))SND.play(n,d);S.prev=p;const first=lastStep===null;if(!first){S.sel=null;if(!(p.phase==='night'))S.show=S.cry=false}lastStep=p.step;if(!first&&p.wait?.includes(S.me)&&p.phase!=='reveal')try{navigator.vibrate?.(120)}catch{}}
  $('top').textContent=(S.mode==='solo'?'練習':'房號 '+S.code)+(p.round?`　第 ${p.round} 回合，共 ${p.players.length} 回合`:'')+(S.mode==='net'&&!S.net?'　重新連線中…':'');
  const f=document.activeElement?.id;const inG=p.phase!=='lobby'&&p.phase!=='over';
  $('app').innerHTML=p.phase==='lobby'?vLobby():p.phase==='over'?vOver()+`<section><button class="quiet" id="leave">${S.host===S.me&&S.mode==='net'?'關閉房間':'離開'}</button></section>`:vBoard()+`<div class="cols"><div>${S.sec&&!S.watch||p.players.some(x=>x.u===S.me)?'':'<p class="tip">這支手機目前是中央圖板，不會顯示任何人的秘密。</p>'}${vAct()}${vMe()}</div><div>${vSeats()}${vLog()}</div></div><section><button class="quiet" id="${S.host===S.me?'stop':'leave'}">${S.host===S.me?'結束這局':'離開房間'}</button></section>`;
@@ -2586,6 +2623,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  if(d.solo){if($('name').value.trim())ls('name',$('name').value.trim());solo(+d.solo);scrollTo(0,0)}
  else if(id==='create'){if(saveName())run(create)}
  else if(id==='watch')run(()=>enter($('code').value,true));
+ else if(id==='home'){try{history.replaceState(null,'',location.pathname)}catch{}$('app').innerHTML=vHome()}
+ else if(id==='snd'){SND.on=!SND.on;ls('mute',SND.on?null:'1');sndBtn();if(SND.on){SND.unlock();setTimeout(()=>SND.play('turn'),120)}}
  else if(id==='rules')$('help').showModal();
  else if(id==='copy')copy(inviteUrl());
  else if(id==='copys')copy('血與刃戰績\n'+Object.values(p.score).sort((a,b)=>b.p-a.p).map((o,i)=>`${i+1}. ${o.name}　${o.p} 分　${o.w} 勝 ${o.n-o.w} 敗`).join('\n'));
@@ -2594,6 +2633,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(id==='bot'){const k=['甲','乙','丙','丁','戊','己','庚','辛','壬'].find(x=>!G.players.some(q=>q.name==='電腦'+x));G.players.push({u:'bot'+Date.now().toString(36)+ri(999),name:'電腦'+k,bot:true});commit()}
  else if(id==='start'){if(deal(G)){S.show=false;commit();scrollTo(0,0)}}
  else if(id==='peek'||id==='peek2'){S.show=!S.show;render()}
+ else if(id==='cry'){S.cry=!S.cry;render()}
  else if(id==='ready')send({t:'ready'});
  else if(d.v)send({v:d.v});else if(d.c){S.sel=+d.c;render()}
  else if(id==='play')send({v:S.sel});else if(id==='pass'||id==='noswap')send({v:null});else if(id==='next')send({});
@@ -2602,6 +2642,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||
  else if(id==='stop')ask('要結束這局嗎？這局不會計分。','結束這局',()=>{if(S.mode==='solo')return quit();G.phase='lobby';G.step++;syncLobby()});
  else if(id==='leave')ask(S.host===S.me&&S.mode==='net'?'關閉後，所有人都會離開房間，分數也會清掉。':'要離開嗎？','確定',leave)});
 document.addEventListener('submit',e=>{if(e.target.id!=='joinf')return;e.preventDefault();if(saveName())run(()=>enter($('code').value))});
+SND.on=ls('mute')!=='1';const sndBtn=()=>{$('snd').textContent=SND.on?'音效：開':'音效：關';$('snd').setAttribute('aria-pressed',SND.on)};sndBtn();
+for(const e of['pointerup','click','keydown'])document.addEventListener(e,SND.unlock,{capture:true,passive:true});
 $('fxl').innerHTML=Object.entries(FX).map(([k,[t,d]])=>`<li><b>${t}</b>　${d}</li>`).join('');
 $('conf').innerHTML='<tr><th>人數</th>'+ROLES.map(r=>`<th>${R[r][0]}</th>`).join('')+'</tr>'+[5,6,7,8,9,10].map(n=>`<tr><td><b>${n}</b></td>${ROLES.map(r=>`<td>${comp(n)[r]}</td>`).join('')}</tr>`).join('');
 render();
